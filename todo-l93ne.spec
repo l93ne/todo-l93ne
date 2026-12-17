@@ -1,5 +1,5 @@
 Name: todo-l93ne
-Version: 1.0
+Version: 1.1
 Release: alt1
 Summary: Simple task list kept in the user's configuration directory
 License: GPL-3.0-or-later
@@ -19,5 +19,8 @@ install -D -m755 %SOURCE0 %buildroot%_bindir/todo-l93ne
 %_bindir/todo-l93ne
 
 %changelog
+* Thu Dec 17 2026 l93ne <l93ne@altlinux.org> 1.1-alt1
+- Added count command and number of unfinished tasks in the list.
+
 * Thu Dec 17 2026 l93ne <l93ne@altlinux.org> 1.0-alt1
 - Initial build.
